@@ -1,0 +1,32 @@
+{
+ "name": "Little Aviary 2027 Life Planner",
+ "short_name": "Aviary",
+ "description": "Planner pribadi 2027: tugas, kebiasaan, tujuan, keuangan, dan jurnal.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "id",
+ "background_color": "#f1ead9",
+ "theme_color": "#5d7d62",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
